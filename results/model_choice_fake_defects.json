@@ -1,0 +1,24 @@
+{
+ "resnet18": {
+  "file_mb": 12.4,
+  "seconds_per_photo": 0.058,
+  "caught": {
+   "chip": "40 of 40",
+   "dirt": "32 of 40",
+   "crack": "27 of 40"
+  },
+  "caught_all": 0.825,
+  "median_score_over_limit": 1.393
+ },
+ "wide_resnet50_2": {
+  "file_mb": 60.6,
+  "seconds_per_photo": 0.122,
+  "caught": {
+   "chip": "38 of 40",
+   "dirt": "33 of 40",
+   "crack": "24 of 40"
+  },
+  "caught_all": 0.7917,
+  "median_score_over_limit": 1.272
+ }
+}

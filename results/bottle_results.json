@@ -1,0 +1,49 @@
+{
+ "good_photos": 20,
+ "defective_photos": 63,
+ "caught": 60,
+ "caught_range": [
+  0.8691,
+  0.9837
+ ],
+ "false_rejects": 0,
+ "false_reject_range": [
+  0.0,
+  0.1611
+ ],
+ "one_false_reject_is": 0.05,
+ "by_defect": {
+  "broken_large": {
+   "photos": 20,
+   "caught": 20,
+   "hot_spot_on_defect": 20
+  },
+  "broken_small": {
+   "photos": 22,
+   "caught": 22,
+   "hot_spot_on_defect": 22
+  },
+  "contamination": {
+   "photos": 21,
+   "caught": 18,
+   "hot_spot_on_defect": 21
+  }
+ },
+ "misses": [
+  "contamination/003.png",
+  "contamination/012.png",
+  "contamination/020.png"
+ ],
+ "false_reject_photos": [],
+ "hot_spot_on_defect": 63,
+ "ranking_auroc": 1.0,
+ "wrong_view_warnings": [
+  "broken_large/003.png"
+ ],
+ "median_seconds": 0.0761,
+ "slowest_seconds": 0.1012,
+ "timed_on": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+ "threshold": 10.396852493286133,
+ "backbone": "resnet18",
+ "model_sha256": "c09143b2a52de71b70ca9f0910daa88c5d10dede018d3f8dbbd07b339550ca74"
+}
