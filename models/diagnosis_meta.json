@@ -1,0 +1,48 @@
+{
+ "training_fault_shifts": 2000,
+ "training_healthy_shifts": 1000,
+ "signals": 55,
+ "trees": 400,
+ "settings_tried": [
+  {
+   "min_samples_leaf": 1,
+   "max_features": "sqrt",
+   "top1": 0.912,
+   "top3": 0.973,
+   "log_loss": 0.3721
+  },
+  {
+   "min_samples_leaf": 1,
+   "max_features": 0.3,
+   "top1": 0.9165,
+   "top3": 0.973,
+   "log_loss": 0.3177
+  },
+  {
+   "min_samples_leaf": 3,
+   "max_features": "sqrt",
+   "top1": 0.911,
+   "top3": 0.9755,
+   "log_loss": 0.3839
+  },
+  {
+   "min_samples_leaf": 3,
+   "max_features": 0.3,
+   "top1": 0.912,
+   "top3": 0.979,
+   "log_loss": 0.3246
+  }
+ ],
+ "settings_used": {
+  "min_samples_leaf": 1,
+  "max_features": 0.3
+ },
+ "cross_validated_top1": 0.9165,
+ "cross_validated_top3": 0.973,
+ "alarm_limit": 0.8407,
+ "alarm_calibration_shifts": 200,
+ "alarm_false_alarm_aim": 0.05,
+ "alarm_spotted_out_of_bag": 0.727,
+ "scikit_learn": "1.10.0",
+ "seconds": 132.2
+}
