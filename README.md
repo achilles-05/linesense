@@ -4,7 +4,9 @@
 
 A web app with one job: spot a production problem on a bottle or can line, find its likely cause and recommend a fix.
 
-[90-second demo](docs/demo.mp4) · [Two-page report](report/LineSense_report.pdf)
+[Live app](https://linesense-sk555.streamlit.app) · [90-second demo](docs/demo.mp4) · [Two-page report](report/LineSense_report.pdf)
+
+The live app runs on free hosting and goes to sleep when nobody has visited for 12 hours. If it is asleep, press the button on the page to wake it and give it a minute or two.
 
 ![The Line page during a packer jam. OEE has dropped from 92% to 73% and Packing is marked as the bottleneck.](docs/line.png)
 
