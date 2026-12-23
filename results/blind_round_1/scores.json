@@ -1,0 +1,215 @@
+{
+ "round": 1,
+ "model_sha256": "cfa91542c6342840dc6a313ed3b64ef2818e6392a3bcee00412ed8ab3b039977",
+ "fault_shifts": 100,
+ "healthy_shifts": 100,
+ "top1": 92,
+ "top1_range": [
+  0.85,
+  0.9589
+ ],
+ "top3": 98,
+ "top3_range": [
+  0.93,
+  0.9945
+ ],
+ "random_guess": 0.125,
+ "spotted": 80,
+ "spotted_range": [
+  0.7112,
+  0.8666
+ ],
+ "healthy_false_alarms": 6,
+ "healthy_false_alarm_range": [
+  0.0278,
+  0.1248
+ ],
+ "top1_when_spotted": [
+  80,
+  80
+ ],
+ "by_severity": {
+  "mild": {
+   "shifts": 21,
+   "top1": 15,
+   "top3": 20,
+   "spotted": 12
+  },
+  "medium": {
+   "shifts": 43,
+   "top1": 42,
+   "top3": 42,
+   "spotted": 35
+  },
+  "severe": {
+   "shifts": 36,
+   "top1": 35,
+   "top3": 36,
+   "spotted": 33
+  }
+ },
+ "by_age": {
+  "under 1 h": {
+   "shifts": 24,
+   "top1": 19,
+   "top3": 22,
+   "spotted": 11
+  },
+  "1 to 2 h": {
+   "shifts": 35,
+   "top1": 33,
+   "top3": 35,
+   "spotted": 29
+  },
+  "over 2 h": {
+   "shifts": 41,
+   "top1": 40,
+   "top3": 41,
+   "spotted": 40
+  }
+ },
+ "by_fault": {
+  "camera_drift": {
+   "shifts": 12,
+   "top1": 12,
+   "top3": 12,
+   "spotted": 8
+  },
+  "cold_washer": {
+   "shifts": 13,
+   "top1": 11,
+   "top3": 13,
+   "spotted": 10
+  },
+  "low_air": {
+   "shifts": 13,
+   "top1": 13,
+   "top3": 13,
+   "spotted": 12
+  },
+  "misprint": {
+   "shifts": 12,
+   "top1": 12,
+   "top3": 12,
+   "spotted": 12
+  },
+  "motor_heat": {
+   "shifts": 13,
+   "top1": 12,
+   "top3": 12,
+   "spotted": 12
+  },
+  "no_material": {
+   "shifts": 13,
+   "top1": 12,
+   "top3": 13,
+   "spotted": 9
+  },
+  "packer_jam": {
+   "shifts": 12,
+   "top1": 11,
+   "top3": 11,
+   "spotted": 10
+  },
+  "worn_tool": {
+   "shifts": 12,
+   "top1": 9,
+   "top3": 12,
+   "spotted": 7
+  }
+ },
+ "confusion": {
+  "order": [
+   "worn_tool",
+   "low_air",
+   "cold_washer",
+   "misprint",
+   "camera_drift",
+   "packer_jam",
+   "motor_heat",
+   "no_material"
+  ],
+  "rows_true_columns_guess": [
+   [
+    9,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   [
+    0,
+    13,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    11,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    12,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    12,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    12,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    12
+   ]
+  ]
+ }
+}
