@@ -1,0 +1,6 @@
+# Only needed to repeat the training. The app itself uses ../requirements.txt
+anomalib==2.9.1
+torch==2.16.0
+onnx==1.24.0
+onnxscript==0.7.2
+pyarrow==26.0.1
