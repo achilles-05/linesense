@@ -1,6 +1,6 @@
 # LineSense
 
-*Made by Shreeji Kumawat out of interest in Orora's work. Uses public and simulated data only.*
+*Made out of interest in Orora's work. Uses public and simulated data only.*
 
 A web app with one job: spot a production problem on a bottle or can line, find its likely cause and recommend a fix.
 
